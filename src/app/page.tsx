@@ -25,7 +25,7 @@ const socials = [
   { icon: XIcon, href: "https://x.com/invalid", label: "X" },
   {
     icon: LinkedinIcon,
-    href: "https://linkedin.com/in/invalid",
+    href: "https://linkedin.com/in/justarpan",
     label: "LinkedIn",
   },
   {
@@ -35,7 +35,7 @@ const socials = [
   },
   {
     icon: Instagram,
-    href: "https://instagram.com/invalid",
+    href: "https://instagram.com/officialrickastley",
     label: "Instagram",
   },
 ];
