@@ -10,6 +10,7 @@ import {
   MapPin,
   ArrowUpRight,
   Star,
+  Activity,
   Terminal,
   Wrench,
   Plus,
@@ -261,7 +262,35 @@ export default function Home() {
             Personal account only - company commits cannot be displayed here.
           </p>
 
-          <div className="mt-8 rounded-xl border border-white/5 bg-white/2 p-5">
+          <div className="mt-8 rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.045] to-white/[0.015] p-5 shadow-[0_18px_60px_rgba(0,0,0,0.22)] sm:p-6">
+            <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-2.5">
+                <div className="flex size-8 items-center justify-center rounded-lg border border-lime-300/20 bg-lime-300/[0.08]">
+                  <Activity className="size-4 text-lime-300" />
+                </div>
+                <div>
+                  <p className="text-sm font-semibold tracking-tight text-gray-100">
+                    Contribution activity
+                  </p>
+                  <p className="mt-0.5 text-[11px] text-gray-500">
+                    A look at my work over the last year
+                  </p>
+                </div>
+              </div>
+              <Link
+                href="https://github.com/realarpan"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Arpan on GitHub"
+                className="group inline-flex w-fit items-center gap-2 rounded-xl border border-white/15 bg-white/[0.07] px-3.5 py-2.5 text-sm text-gray-200 shadow-[inset_0_1px_0_rgba(255,255,255,0.07)] transition-all duration-200 hover:border-lime-300/40 hover:bg-lime-300/[0.09] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime-300/60"
+              >
+                <GithubIcon className="size-4 text-gray-300 transition-colors group-hover:text-lime-300" />
+                <span className="font-medium">github.com</span>
+                <span className="text-gray-500">/</span>
+                <span className="font-semibold text-white">realarpan</span>
+                <ArrowUpRight className="ml-0.5 size-3.5 text-gray-400 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-lime-300" />
+              </Link>
+            </div>
             <div className="flex justify-center overflow-x-auto">
               <GitHubCalendar
                 username="realarpan"
@@ -295,15 +324,7 @@ export default function Home() {
                 </span>
                 More
               </div>
-              <Link
-                href="https://github.com/realarpan"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-medium border border-white/10 text-gray-500 rounded-lg hover:bg-white/5 hover:text-white transition-all"
-              >
-                <GithubIcon className="size-3" />
-                View Profile
-              </Link>
+
             </div>
           </div>
         </div>
