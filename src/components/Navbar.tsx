@@ -30,7 +30,7 @@ export default function Navbar() {
     <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6 sm:pt-4">
       <nav aria-label="Main navigation" className={`mx-auto flex h-[62px] max-w-[1080px] items-center justify-between rounded-2xl border px-3 backdrop-blur-2xl transition-all duration-300 sm:px-5 ${scrolled ? "border-white/10 bg-[#10130d]/90 shadow-[0_16px_55px_rgba(0,0,0,.35)]" : "border-white/[.07] bg-[#0b1117]/65 shadow-lg shadow-black/10"}`}>
         <Link href="/" aria-label="Arpan home" className="group flex items-center gap-2.5 rounded-xl px-2 py-1.5">
-          <span className="flex size-8 items-center justify-center rounded-xl border border-lime-200/20 bg-lime-200/[.08] text-xs font-bold text-lime-100 transition group-hover:bg-lime-200/[.14]">A</span>
+          <span aria-hidden="true" className="relative flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-lime-200/25 bg-[linear-gradient(145deg,rgba(217,249,157,.16),rgba(217,249,157,.035))] text-[10px] font-black tracking-[-.12em] text-lime-100 shadow-[inset_0_1px_0_rgba(255,255,255,.12),0_4px_16px_rgba(0,0,0,.2)] transition duration-300 group-hover:-translate-y-0.5 group-hover:border-lime-200/50 group-hover:shadow-[0_5px_20px_rgba(190,242,100,.12)]"><span className="relative z-10 pr-[2px]">A<span className="text-lime-300">M</span></span><span className="absolute -bottom-2 -right-2 size-5 rounded-full bg-lime-200/15 blur-[5px]" /></span>
           <span className="text-[15px] font-semibold tracking-[-.04em] text-white">arpan<span className="text-lime-200">.</span></span>
         </Link>
 
